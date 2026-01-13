@@ -1,0 +1,165 @@
+Country,City,Latitude,Longitude,Population,Continent
+Afghanistan,Kabul,34.5553,69.2075,4600000,Asia
+Albania,Tirana,41.3275,19.8189,500000,Europe
+Algeria,Alger,36.7538,3.0588,3000000,Africa
+Andorra,Andorra la Vella,42.5063,1.5218,50000,Europe
+Angola,Luanda,-8.8390,13.2894,8500000,Africa
+Antigua and Barbuda,Saint John’s,17.1274,-61.8468,25000,North America
+Argentina,Buenos Aires,-34.6037,-58.3816,15500000,South America
+Armenia,Yerevan,40.1792,44.4991,1100000,Asia
+Australia,Canberra,-35.2809,149.1300,480000,Oceania
+Australia,Sydney,-33.8688,151.2093,6500000,Oceania
+Australia,Melbourne,-37.8136,144.9631,5100000,Oceania
+Austria,Wien,48.2082,16.3738,2600000,Europe
+Azerbaijan,Bakı,40.4093,49.8671,2300000,Asia
+Bahamas,Nassau,25.0443,-77.3504,450000,North America
+Bahrain,Manama,26.2285,50.5861,600000,Asia
+Bangladesh,Dhaka,23.8103,90.4125,36600000,Asia
+Barbados,Bridgetown,13.0975,-59.6167,280000,North America
+Belarus,Minsk,53.9000,27.5667,2100000,Europe
+Belgium,Bruxelles,50.8503,4.3517,2100000,Europe
+Belize,Belmopan,17.2510,-88.7664,85000,North America
+Benin,Porto‑Novo,6.4969,2.6289,350000,Africa
+Bhutan,Thimphu,27.4728,89.6390,120000,Asia
+Bolivia,Sucre,-19.0196,-65.2619,450000,South America
+Bosnia and Herzegovina,Sarajevo,43.8563,18.4131,550000,Europe
+Botswana,Gaborone,-24.6282,25.9231,260000,Africa
+Brazil,Brasília,-15.7939,-47.8828,4000000,South America
+Brazil,São Paulo,-23.5505,-46.6333,19000000,South America
+Brazil,Rio de Janeiro,-22.9068,-43.1729,13500000,South America
+Brunei,Bandar Seri Begawan,4.9031,114.9398,125000,Asia
+Bulgaria,Sofiia,42.6977,23.3219,1270000,Europe
+Burkina Faso,Ouagadougou,12.3714,-1.5197,2600000,Africa
+Burundi,Gitega,-3.4264,29.9301,135000,Africa
+Cambodia,Phnom Penh,11.5564,104.9282,2300000,Asia
+Cameroon,Yaoundé,3.8480,11.5021,2500000,Africa
+Canada,Ottawa,45.4215,-75.6972,1500000,North America
+Canada,Toronto,43.6532,-79.3832,6900000,North America
+Cape Verde,Praia,14.9330,-23.5133,240000,Africa
+Central African Republic,Bangui,4.3947,18.5582,900000,Africa
+Chad,N’Djamena,12.1348,15.0557,1400000,Africa
+Chile,Santiago,-33.4489,-70.6693,7000000,South America
+China,Beijing,39.9042,116.4074,17000000,Asia
+China,Shanghai,31.2304,121.4737,29600000,Asia
+Colombia,Bogotá,4.7110,-74.0721,11000000,South America
+Comoros,Moroni,-11.7172,43.2473,120000,Africa
+Costa Rica,San José,9.9281,-84.0907,2200000,North America
+Croatia,Zagreb,45.8150,15.9819,1100000,Europe
+Cuba,Havana,23.1136,-82.3666,2100000,North America
+Cyprus,Nicosia,35.1856,33.3823,320000,Europe
+Czech Republic,Praha,50.0755,14.4378,2700000,Europe
+Denmark,København,55.6761,12.5683,2100000,Europe
+Djibouti,Djibouti,11.5721,43.1456,600000,Africa
+Dominica,Roseau,15.3000,-61.3833,60000,North America
+Dominican Republic,Santo Domingo,18.4861,-69.9312,3300000,North America
+Ecuador,Quito,-0.1807,-78.4678,2800000,South America
+Egypt,Cairo,30.0444,31.2357,25600000,Africa
+El Salvador,San Salvador,13.6929,-89.2182,1800000,North America
+Equatorial Guinea,Malabo,3.7500,8.7833,340000,Africa
+Eritrea,Asmara,15.3229,38.9251,800000,Africa
+Estonia,Tallinn,59.4370,24.7536,450000,Europe
+Eswatini,Mbabane,-26.3054,31.1367,250000,Africa
+Ethiopia,Addis Ababa,9.0300,38.7400,5000000,Africa
+Fiji,Suva,-18.1248,178.4501,330000,Oceania
+Finland,Helsinki,60.1699,24.9384,1300000,Europe
+France,Paris,48.8566,2.3522,13171000,Europe
+Gabon,Libreville,0.4162,9.4673,900000,Africa
+Gambia,Banjul,13.4549,-16.5780,450000,Africa
+Georgia,Tbilisi,41.7151,44.8271,1500000,Asia
+Germany,Berlin,52.5200,13.4050,3800000,Europe
+Ghana,Accra,5.6037,-0.1870,2900000,Africa
+Greece,Athínai,37.9838,23.7275,3200000,Europe
+Grenada,St. George’s,12.0561,-61.7488,35000,North America
+Guatemala,Guatemala City,14.6349,-90.5069,2600000,North America
+Guinea,Conakry,9.6412,-13.5784,2200000,Africa
+Guinea-Bissau,Bissau,11.8636,-15.5977,500000,Africa
+Guyana,Georgetown,6.8013,-58.1553,350000,South America
+Haiti,Port-au-Prince,18.5944,-72.3074,2900000,North America
+Honduras,Tegucigalpa,14.0723,-87.1921,1500000,North America
+Hungary,Budapest,47.4979,19.0402,3300000,Europe
+Iceland,Reykjavík,64.1466,-21.9426,240000,Europe
+India,New Delhi,28.6139,77.2090,30200000,Asia
+India,Mumbai,19.0760,72.8777,20200000,Asia
+Indonesia,Jakarta,-6.2088,106.8456,41900000,Asia
+Iran,Tehran,35.6892,51.3890,8800000,Asia
+Iraq,Baghdad,33.3128,44.3615,6800000,Asia
+Ireland,Dublin,53.3498,-6.2603,2100000,Europe
+Israel,Jerusalem,31.7683,35.2137,1200000,Asia
+Italy,Roma,41.9028,12.4964,4300000,Europe
+Jamaica,Kingston,17.9712,-76.7936,650000,North America
+Japan,Tōkyō,35.6762,139.6503,33400000,Asia
+Jordan,Amman,31.9454,35.9284,4000000,Asia
+Kazakhstan,Astana,51.1605,71.4704,1300000,Asia
+Kenya,Nairobi,-1.2921,36.8219,4500000,Africa
+Kiribati,South Tarawa,-0.3302,173.0279,70000,Oceania
+Kuwait,Kuwait City,29.3759,47.9774,1500000,Asia
+Kyrgyzstan,Bishkek,42.8746,74.5698,1000000,Asia
+Laos,Vientiane,17.9757,102.6331,1050000,Asia
+Latvia,Rīga,56.9496,24.1052,1000000,Europe
+Lebanon,Beirut,33.8938,35.5018,2200000,Asia
+Liberia,Monrovia,6.3156,-10.8074,1200000,Africa
+Libya,Tripoli,32.8872,13.1913,1000000,Africa
+Liechtenstein,Vaduz,47.1410,9.5209,20000,Europe
+Lithuania,Vilnius,54.6872,25.2797,700000,Europe
+Luxembourg,Luxembourg,49.6116,6.1319,130000,Europe
+Malawi,Lilongwe,-13.9626,33.7741,1000000,Africa
+Malaysia,Kuala Lumpur,3.1390,101.6869,8500000,Asia
+Maldives,Malé,4.1755,73.5093,150000,Asia
+Malta,Valletta,35.8997,14.5146,7000,Europe
+Mauritania,Nouakchott,18.0735,-15.9582,1100000,Africa
+Mauritius,Port Louis,-20.1660,57.4980,180000,Africa
+Morocco,Rabat,34.0209,-6.8416,1900000,Africa
+Mozambique,Maputo,-25.9653,32.5892,2300000,Africa
+Namibia,Windhoek,-22.5609,17.0658,450000,Africa
+Niger,Niamey,13.5120,2.1120,1400000,Africa
+Nigeria,Abuja,9.0765,7.3986,4100000,Africa
+Rwanda,Kigali,-1.9706,30.1044,1200000,Africa
+São Tomé and Príncipe,São Tomé,0.3302,6.7333,70000,Africa
+Senegal,Dakar,14.7167,-17.4677,3200000,Africa
+Seychelles,Victoria,-4.6167,55.4500,40000,Africa
+Sierra Leone,Freetown,8.4657,-13.2317,1200000,Africa
+Somalia,Mogadishu,2.0469,45.3182,2200000,Africa
+South Africa,Pretoria,-25.7479,28.2293,2500000,Africa
+South Africa,Cape Town,-33.9249,18.4241,4500000,Africa
+South Africa,Johannesburg,-26.2041,28.0473,9600000,Africa
+South Sudan,Juba,4.8594,31.5713,525000,Africa
+Sudan,Khartoum,15.5007,32.5599,6000000,Africa
+Tanzania,Dodoma,-6.1630,35.7516,500000,Africa
+Tanzania,Dar es Salaam,-6.7924,39.2083,7500000,Africa
+Togo,Lomé,6.1725,1.2314,1700000,Africa
+Tunisia,Tunis,36.8065,10.1815,2700000,Africa
+Uganda,Kampala,0.3476,32.5825,3100000,Africa
+Zambia,Lusaka,-15.3875,28.3228,2200000,Africa
+Zimbabwe,Harare,-17.8252,31.0335,2300000,Africa
+New Zealand,Wellington,-41.2865,174.7762,430000,Oceania
+New Zealand,Auckland,-36.8485,174.7633,2200000,Oceania
+Papua New Guinea,Port Moresby,-9.4438,147.1803,800000,Oceania
+Palau,Ngerulmud,7.5000,134.6247,400,Oceania
+Samoa,Apia,-13.8333,-171.7667,78000,Oceania
+Solomon Islands,Honiara,-9.4348,159.9494,120000,Oceania
+Tonga,Nukuʻalofa,-21.1394,-175.2042,24000,Oceania
+Tuvalu,Funafuti,-8.5167,179.2167,6000,Oceania
+Vanuatu,Port Vila,-17.7333,168.3273,50000,Oceania
+Mexico,Mexico City,19.4326,-99.1332,23000000,North America
+United States,Washington,38.9072,-77.0369,7000000,North America
+United States,New York,40.7128,-74.0060,23000000,North America
+United States,Los Angeles,34.0522,-118.2437,18500000,North America
+United States,Chicago,41.8781,-87.6298,9500000,North America
+United States,Houston,29.7604,-95.3698,7500000,North America
+United States,Phoenix,33.4484,-112.0740,5000000,North America
+United States,Philadelphia,39.9526,-75.1652,6000000,North America
+United States,San Antonio,29.4241,-98.4936,3200000,North America
+United States,San Diego,32.7157,-117.1611,3400000,North America
+United States,Dallas,32.7767,-96.7970,4200000,North America
+United States,San Jose,37.3382,-121.8863,2200000,North America
+Mexico,Guadalajara,20.6597,-103.3496,5500000,North America
+Brazil,Belo Horizonte,-19.9167,-43.9345,6500000,South America
+Brazil,Salvador,-12.9718,-38.5011,4300000,South America
+Peru,Lima,-12.0464,-77.0428,11500000,South America
+Paraguay,Asunción,-25.2637,-57.5759,700000,South America
+Suriname,Paramaribo,5.8520,-55.2038,250000,South America
+Uruguay,Montevideo,-34.9011,-56.1645,1700000,South America
+Venezuela,Caracas,10.4806,-66.9036,4200000,South America
+Colombia,Medellín,6.2447,-75.5748,3900000,South America
+Chile,Valparaíso,-33.0472,-71.6127,1000000,South America
+Ecuador,Guayaquil,-2.1700,-79.9224,3200000,South America
